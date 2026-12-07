@@ -1,0 +1,9 @@
+node_modules/
+contract/node_modules/
+contract/cache/
+contract/artifacts/
+contract/.npm-cache/
+coverage/
+.env
+*.log
+.DS_Store

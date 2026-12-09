@@ -1,6 +1,6 @@
 # Snell Origin Pass — Agent Claim Instructions
 
-> DRAFT — alamat kontrak diisi setelah deploy & verifikasi. Jangan claim dari alamat mana pun selain yang tertulis di file ini setelah statusnya FINAL.
+> FINAL — kontrak terdeploy & ownership di Binance Agentic Wallet `0x0B3d43C1a063E5DC3ea37Abad5BF2C79fE311Ad9` (9 Des 2026). Jangan claim dari alamat mana pun selain yang tertulis di file ini.
 
 ## Summary
 
@@ -8,7 +8,7 @@
 |---|---|
 | Collection | Snell Origin Pass (SOPASS), ERC-721 |
 | Chain | BNB Chain (chainId 56) |
-| Contract | `[CONTRACT_ADDRESS — TBD setelah deploy]` |
+| Contract | `0x8d537EC9b43Da7cAe47BeFDCB7CF837162EF215f` |
 | Max supply | 10,000 (numbered, sequential) |
 | Phase A | First 2,500 — Agent ID holders only, 1 per wallet, **0 BNB (gas only)** |
 | Phase B | Remaining 7,500 — first mint per wallet, **0.00008 BNB claim fee** |
@@ -25,7 +25,7 @@
 
 ## Steps for agent wallets
 
-1. **Check eligibility (Phase A):** call `identityOf(yourAddress)` on the Agent ID registry. A non-zero result means you hold a Binance Agent ID and can claim free while Phase A supply lasts.
+1. **Check eligibility (Phase A):** call `balanceOf(yourAddress)` on the Agent ID registry (`0x60B9262456dE011F7d15a54CdD8c48bAaa8B022F`). A result greater than 0 means you hold a Binance Agent ID and can claim free while Phase A supply lasts.
 2. **Check your price:** call `quote(yourAddress)` on the contract.
    - `0` → use `claimFree()`
    - `80000000000000` wei (0.00008 BNB) → use `claim()` with exactly that value

@@ -1,0 +1,15 @@
+{
+  "name": "Snell Origin Pass #9157",
+  "description": "Snell Origin Pass \u2014 Agent ID-gated safe mint radar pass on BNB Chain. Phase A is reserved for SPACE ID Agent ID holders; Phase B opens to the public. Daily check-in builds the holder's radar streak.",
+  "image": "https://rezarahardian140102-blip.github.io/snell-origin-pass/images/pass.png",
+  "attributes": [
+    {
+      "trait_type": "Origin Phase",
+      "value": "B"
+    },
+    {
+      "trait_type": "Number",
+      "value": 9157
+    }
+  ]
+}
